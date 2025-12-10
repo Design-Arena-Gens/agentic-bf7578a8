@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-feature-settings: "ss01" on, "cv02" on;
+  font-family: var(--font-geist-sans), system-ui;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid theme(colors.sky.300 / 0.5);
+  outline-offset: 2px;
+}
+
+section {
+  scroll-margin-top: 120px;
+}
